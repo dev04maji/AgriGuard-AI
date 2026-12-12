@@ -34,6 +34,6 @@ __pycache__/
 
 #FOR DATASET
 backend/dataset/
-*.h5
+#*.h5
 *.jpg
 *.png
